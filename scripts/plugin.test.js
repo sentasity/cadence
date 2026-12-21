@@ -12,11 +12,12 @@ test('public plugin runs outside this checkout without project skills or private
   t.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
   const root = path.join(tmp, 'installed plugin');
   const cwd = path.join(tmp, 'consumer');
-  fs.mkdirSync(root);
   fs.mkdirSync(cwd);
-  const from = path.resolve(__dirname, '..');
-  for (const name of ['agents', 'skills', 'scripts', 'defaults', 'hooks', 'templates', 'plugin.json', '.claude-plugin']) {
-    fs.cpSync(path.join(from, name), path.join(root, name), { recursive: true });
+  const archive = execFileSync('bash', [path.join(__dirname, 'package-plugin.sh')], { maxBuffer: 32 << 20 });
+  execFileSync('tar', ['-xzf', '-', '-C', tmp], { input: archive });
+  fs.renameSync(path.join(tmp, 'cadence'), root);
+  for (const name of ['.agents', '.claude', '.rulesync', '.git', '.cadence']) {
+    assert.ok(!fs.existsSync(path.join(root, name)), name);
   }
   const native = JSON.parse(fs.readFileSync(path.join(root, 'plugin.json')));
   const original = JSON.parse(fs.readFileSync(path.join(root, '.claude-plugin/plugin.json')));
@@ -45,7 +46,8 @@ test('public plugin runs outside this checkout without project skills or private
   fs.mkdirSync(path.join(cwd, 'nested'));
   run(path.join(cwd, 'nested'));
   const migrated = fs.readFileSync(config, 'utf8');
-  assert.match(migrated, /^config_version: 12/m);
+  const defaults = fs.readFileSync(path.join(root, 'defaults/config.default.yaml'), 'utf8');
+  assert.equal(migrated.match(/^config_version: (\d+)/m)[1], defaults.match(/^config_version: (\d+)/m)[1]);
   run(cwd);
   assert.equal(fs.readFileSync(config, 'utf8'), migrated);
   assert.equal(fs.readFileSync(path.join(cwd, '.cadence/config.local.yaml'), 'utf8'), '# personal\n');

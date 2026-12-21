@@ -77,6 +77,7 @@ jobs:
             echo "Release $tag already exists; nothing to do."
             exit 0
           fi
-          gh release create "$tag" --verify-tag \
+          bash scripts/package-plugin.sh > "$RUNNER_TEMP/cadence.tar.gz"
+          gh release create "$tag" "$RUNNER_TEMP/cadence.tar.gz" --verify-tag \
             --title "$tag — $HEADLINE" \
             --notes-file /tmp/notes.md

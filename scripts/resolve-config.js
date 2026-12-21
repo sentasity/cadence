@@ -75,6 +75,9 @@ function findConfigDir(startDir) {
     ) {
       return dir;
     }
+    // A linked worktree has a .git file. Neither kind of checkout can
+    // borrow a parent's private settings or worktree hooks.
+    if (fs.existsSync(path.join(dir, '.git'))) return null;
     const parent = path.dirname(dir);
     if (parent === dir) {
       return null;
