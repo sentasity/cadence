@@ -1,0 +1,5 @@
+{
+  "targets": ["claudecode", "codexcli"],
+  "features": ["rules", "skills", "subagents"],
+  "delete": false
+}

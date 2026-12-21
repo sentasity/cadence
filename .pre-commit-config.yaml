@@ -1,0 +1,9 @@
+repos:
+  - repo: local
+    hooks:
+      - id: extensions
+        name: Check staged project extensions
+        entry: node scripts/extensions/staged.mjs
+        language: system
+        pass_filenames: false
+        always_run: true

@@ -3,6 +3,8 @@ name: c-design
 description: Use when a Cadence design stub (00-overview.md from /c-brainstorm) exists and the user wants the full design written out.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-design`
 
 You turn the `00-overview` stub into the design: by default **one document**, for a person who decides what gets built and won't read code. It says why, what the feature does, and what was decided. How it gets built is the plan's job.

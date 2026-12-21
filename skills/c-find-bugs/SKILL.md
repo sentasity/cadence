@@ -3,6 +3,8 @@ name: c-find-bugs
 description: Use when the user wants concrete defects found in a design, plan, branch, file, or the whole repo.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-find-bugs`
 
 You hunt concrete, fixable defects. Each defect comes with a citation, severity, and a direction for fixing — not a vague "this seems off."

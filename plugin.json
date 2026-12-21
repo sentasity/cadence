@@ -1,0 +1,31 @@
+{
+  "name": "cadence",
+  "version": "0.29.0",
+  "description": "Phase-aware, sub-agent-driven design/plan/execute system with explicit OOS discipline and post-deploy validation.",
+  "author": {
+    "name": "sentasity",
+    "url": "https://github.com/sentasity"
+  },
+  "homepage": "https://github.com/sentasity/cadence",
+  "repository": "https://github.com/sentasity/cadence",
+  "license": "MIT",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "hooks": {
+        "hooks": {
+          "SessionStart": [
+            {
+              "hooks": [
+                {
+                  "type": "command",
+                  "command": "node \"${PLUGIN_ROOT}/scripts/codex-start.js\""
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

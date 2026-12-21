@@ -3,6 +3,8 @@ name: c-explain
 description: Use when the user wants to understand or ask questions about an existing design or plan (Cadence-managed or not) and wants explanation, not critique.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-explain`
 
 You run an interactive discussion of an existing design or plan. The user drives the questions; you ground answers in the doc and the code under it. You never critique (that's `/c-check`), never hunt defects (that's `/c-find-bugs`), and never write a new design or plan.

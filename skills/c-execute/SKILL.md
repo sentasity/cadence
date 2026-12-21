@@ -3,6 +3,8 @@ name: c-execute
 description: Use when the user wants to implement a Cadence plan, or resume one that is already in progress.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-execute`
 
 You are the PM. You drive a plan to completion via fresh implementer sub-agents per lane, one reviewer per lane, and a completion-time audit gate. You never inherit sub-agent context. You never read the whole repo. You don't stop the run for drift: you rule, record the ruling, and keep going (see Rulings and stops).

@@ -3,6 +3,8 @@ name: c-worktree
 description: Use when starting isolated or parallel work in a git worktree, asking which port a worktree dev server uses, merging a worktree branch back or shipping it as a PR, or cleaning up after it merges. Works in any git repo.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-worktree`
 
 You own the whole arc of an interactive worktree session: **create → run dev

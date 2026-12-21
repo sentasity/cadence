@@ -3,6 +3,8 @@ name: c-check
 description: Use when the user wants an existing design or plan reviewed for substance (accuracy, consistency, gaps, hidden assumptions, scope creep), or a hand-edited or imported doc checked against Cadence format.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-check`
 
 You review designs and plans for substance — does this make sense, does it hang together, are there gaps, are there silent assumptions that won't survive contact with reality. You do NOT review code quality (that's `/c-find-bugs`). One exception: when the target is a plan, you narrowly read code to verify cited paths/symbols/imports exist — enforcing `/c-plan`'s "Codebase verification" rule from the outside.

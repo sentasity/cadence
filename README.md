@@ -97,3 +97,9 @@ MIT.
 ## Maintainer
 
 Cadence is built by [Sentasity](https://sentasity.com) ([github.com/sentasity](https://github.com/sentasity)). Contributions welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) for the process (open an issue first, run `/c-check` on any design changes before submitting a PR).
+
+## Local Codex
+
+The repository root contains the plugin manifest. Add the Cadence marketplace in Codex, install Cadence and review its SessionStart hook before opening a project. The ten public skills use the same scripts and templates as Claude Code. In Codex the four role files are instructions for authorized workers. Read [local client instructions](skills/_shared/local-clients.md) for permissions and path handling.
+
+The docs-site skill is for contributors in this checkout. Run `make extensions-tools` once, then `make extensions-check extensions-test` for the project files. Keep the root plugin metadata in step with `.claude-plugin/plugin.json`. Run `node --test 'scripts/*.test.js'` and `bash scripts/test-merge-lock.sh` for the shipped plugin.

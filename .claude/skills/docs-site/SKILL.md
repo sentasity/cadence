@@ -1,8 +1,16 @@
 ---
 name: docs-site
-description: Repo-local docs-maintenance dev skill for the Cadence documentation site (the Starlight project in website/). NOT a distributed plugin skill — it never ships to Cadence users. A thin dispatcher that routes to one of three self-contained actions: drift-check (semantically compare each reference page against its source SKILL.md and propose per-page patches, never auto-fixing), new-skill-doc (scaffold a reference page and register it in the sidebar when a new /c-* command ships), and course-lesson (enforce the course voice and structure when writing or revising a course lesson). Use when maintaining, drift-checking, or extending the Cadence docs site.
+description: >-
+  Repo-local docs-maintenance dev skill for the Cadence documentation site (the
+  Starlight project in website/). NOT a distributed plugin skill — it never
+  ships to Cadence users. A thin dispatcher that routes to one of three
+  self-contained actions: drift-check (semantically compare each reference page
+  against its source SKILL.md and propose per-page patches, never auto-fixing),
+  new-skill-doc (scaffold a reference page and register it in the sidebar when a
+  new /c-* command ships), and course-lesson (enforce the course voice and
+  structure when writing or revising a course lesson). Use when maintaining,
+  drift-checking, or extending the Cadence docs site.
 ---
-
 # `docs-site`
 
 You maintain the Cadence documentation site — the Starlight project under `website/`. This is a **repo-local Claude Code skill** at `.claude/skills/docs-site/`. It is a Cadence-development tool only.

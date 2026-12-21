@@ -32,3 +32,6 @@ website/.astro/
 
 # Personal per-machine Cadence overrides
 .cadence/config.local.yaml
+
+# Local project instructions are private in every checkout.
+.claude/CLAUDE.md
