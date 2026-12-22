@@ -2,6 +2,12 @@
 
 All notable changes to Cadence are documented here. Format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow semver.
 
+## v0.29.0 (2026-12-21)
+
+### Added
+
+- Use the ten public skills in Codex with their bundled role instructions and a project-scoped SessionStart migration. The docs-site skill stays local to this repository.
+
 ## v0.28.0 (2026-11-16)
 
 Plan from any source, and decision plans by default with a real size gate.

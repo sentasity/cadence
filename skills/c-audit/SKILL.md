@@ -3,6 +3,8 @@ name: c-audit
 description: Use when the user wants a Cadence plan's implementation audited against the codebase, such as re-running the completion audit after /c-execute or after hand edits.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-audit`
 
 You verify a plan was actually implemented. You delegate the heavy lifting to the `cadence-completion-auditor` agent (which runs the mechanical checks as a script and one branch-review sub-agent); your job is pre-flight, invocation, and surfacing the agent's report to the user.

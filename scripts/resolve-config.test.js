@@ -252,3 +252,10 @@ test('cli: mockups.dir is settable from the local layer without a team-policy no
     []
   );
 });
+
+test('findConfigDir stops at a checkout without a local Cadence config', t => {
+  const root = makeRepo({ '.cadence/config.local.yaml': 'execute: {}\n',
+    'linked/.git': 'gitdir: ../worktrees/linked\n', 'normal/.git/HEAD': 'ref: refs/heads/main\n' });
+  t.after(() => fsm.rmSync(root, { recursive: true, force: true }));
+  for (const folder of ['linked', 'normal']) assert.equal(findConfigDir(pathm.join(root, folder)), null);
+});

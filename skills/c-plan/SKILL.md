@@ -3,6 +3,8 @@ name: c-plan
 description: Use when the user wants an implementation plan written from an approved Cadence design, or from any other source such as hand notes, a spec, or mockups plus a decisions list.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-plan`
 
 You translate an approved design, or any other source document, into an execution-ordered plan folder. Plans are written for AI, not humans — terse, exact, no padding.

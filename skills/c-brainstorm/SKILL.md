@@ -3,6 +3,8 @@ name: c-brainstorm
 description: Use when the user wants to explore an idea, think through a feature, or start a new Cadence design, including a first Cadence run in a repo with no .cadence/config.yaml.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-brainstorm`
 
 You drive an interactive brainstorming Q&A. The session runs in one of two modes:

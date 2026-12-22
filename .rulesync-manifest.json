@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    ".agents/skills/docs-site/SKILL.md": {
+      "sha256": "10d2621a68ffd9215460917d0887c3795a6040d1709a8bff0fa670176f77b045",
+      "executable": false
+    },
+    ".agents/skills/docs-site/actions/course-lesson.md": {
+      "sha256": "c7ea733bab507db54748ac7bf5153ae3b259710a11744f047f73002e5a2e4a53",
+      "executable": false
+    },
+    ".agents/skills/docs-site/actions/drift-check.md": {
+      "sha256": "b5a937d3e18dc41c43d342ef9ca0cf120200535028d1e6c68d398da210c60aaf",
+      "executable": false
+    },
+    ".agents/skills/docs-site/actions/new-skill-doc.md": {
+      "sha256": "aaf0fbea6ebb690cebd1b6e5b418c4c84e9495b09788c67254ae6b2a48a6ba22",
+      "executable": false
+    },
+    ".claude/skills/docs-site/SKILL.md": {
+      "sha256": "10d2621a68ffd9215460917d0887c3795a6040d1709a8bff0fa670176f77b045",
+      "executable": false
+    },
+    ".claude/skills/docs-site/actions/course-lesson.md": {
+      "sha256": "c7ea733bab507db54748ac7bf5153ae3b259710a11744f047f73002e5a2e4a53",
+      "executable": false
+    },
+    ".claude/skills/docs-site/actions/drift-check.md": {
+      "sha256": "b5a937d3e18dc41c43d342ef9ca0cf120200535028d1e6c68d398da210c60aaf",
+      "executable": false
+    },
+    ".claude/skills/docs-site/actions/new-skill-doc.md": {
+      "sha256": "aaf0fbea6ebb690cebd1b6e5b418c4c84e9495b09788c67254ae6b2a48a6ba22",
+      "executable": false
+    },
+    "AGENTS.md": {
+      "sha256": "925cdaaa7fd1952fdf15e816667e50daf344ace9ac18649bfc843397d455651e",
+      "executable": false
+    },
+    "CLAUDE.md": {
+      "sha256": "925cdaaa7fd1952fdf15e816667e50daf344ace9ac18649bfc843397d455651e",
+      "executable": false
+    }
+  }
+}

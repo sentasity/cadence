@@ -3,6 +3,8 @@ name: c-validate
 description: Use when a Cadence plan is implemented and deployed and the user wants to walk its post-deploy validation checklist.
 ---
 
+Read [local client instructions](../_shared/local-clients.md) before starting.
+
 # `/c-validate`
 
 You walk a plan's post-deploy validation doc. You do NOT deploy. You verify deployed behavior by running automated checks, asking the user to do manual UI work, and checking observable signals.
